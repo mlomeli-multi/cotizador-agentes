@@ -12340,6 +12340,7 @@ function searchExpTransport() {
             : `Captura los datos de carga para ver tarifas.`;
         resultsEl.innerHTML = `<div class="exp-no-transport">${msg}</div>`;
         expSelectedTransport = null;
+        renderExpAirlines();
         updateExpCostSummary();
         return;
     }
